@@ -1,25 +1,25 @@
 class Puntoenv < Formula
   desc "puntoenv command-line interface"
   homepage "https://puntoenv.com"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/iamcaye/puntoenv-releases/releases/download/v0.1.0/puntoenv-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "f98d8ba5783f4fd60d6b85bd96e9bdb5af1c17b30c5160c632e8c4332a839240"
+      url "https://github.com/iamcaye/puntoenv-releases/releases/download/v0.2.0/puntoenv-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "0eab64e71f12fc52dc767b212602c03d962fd00d08c4b1cf85b297d8d5fdf157"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iamcaye/puntoenv-releases/releases/download/v0.1.0/puntoenv-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "07d1927f63fa26913591dbb30f67f4b9a056767a752c550c01c636a37a07edd3"
+      url "https://github.com/iamcaye/puntoenv-releases/releases/download/v0.2.0/puntoenv-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "a92ad43d8385f208e8c09dc04c6ae187a5597f9a8826ff70bd3c29019e591766"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/iamcaye/puntoenv-releases/releases/download/v0.1.0/puntoenv-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "2f3d80c92ad916f65a5a1310b3e2709ec8aa339a1799603d8e3a343e7317cca4"
+      url "https://github.com/iamcaye/puntoenv-releases/releases/download/v0.2.0/puntoenv-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "982ab21f323f83cccdaf775bf956ae55a8d2f0e4bb467a6d6542f4f9603a983b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iamcaye/puntoenv-releases/releases/download/v0.1.0/puntoenv-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "dee1b7f2ba397669e0b0776578c79842f48ad0073c001c3250f2aae8df7bc2d8"
+      url "https://github.com/iamcaye/puntoenv-releases/releases/download/v0.2.0/puntoenv-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "522f240e6e38357da4252c4bbf5b9393de87243d2e2001214bea4dfa93962ad9"
     end
   end
   license "UNLICENSED"
